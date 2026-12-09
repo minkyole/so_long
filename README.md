@@ -69,7 +69,7 @@
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[.ber 맵] --> B[파싱 · 검증]
     B --> C[DFS 경로 검사]
     C --> D{게임 루프}
