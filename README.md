@@ -68,6 +68,7 @@
 ## 🔁 게임 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[.ber 맵] --> B[파싱 · 검증]
     B --> C[DFS 경로 검사]
